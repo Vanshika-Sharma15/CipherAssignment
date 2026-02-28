@@ -1,0 +1,87 @@
+/* ---------- GLOBAL ---------- */
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, sans-serif;
+  background: #0f172a;
+  color: white;
+}
+
+/* ---------- APP LAYOUT ---------- */
+
+.app-main {
+  padding: 40px;
+  max-width: 1100px;
+  margin: auto;
+}
+
+/* ---------- ASSIGNMENTS ---------- */
+
+.assignments-view__header {
+  margin-bottom: 30px;
+}
+
+.assignments-view__header h2 {
+  font-size: 28px;
+  margin-bottom: 8px;
+}
+
+.assignments-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 20px;
+}
+
+/* ---------- CARD ---------- */
+
+.assignment-card {
+  background: #1e293b;
+  border-radius: 12px;
+  padding: 20px;
+  cursor: pointer;
+  transition: 0.2s;
+  border: 1px solid #334155;
+}
+
+.assignment-card:hover {
+  transform: translateY(-3px);
+  border-color: #3b82f6;
+}
+
+.assignment-card__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.assignment-card__title {
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.assignment-card__description {
+  color: #94a3b8;
+  font-size: 14px;
+}
+
+/* ---------- DIFFICULTY BADGES ---------- */
+
+.assignment-card__difficulty {
+  padding: 4px 10px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.assignment-card__difficulty.easy {
+  background: #10b981;
+}
+
+.assignment-card__difficulty.medium {
+  background: #f59e0b;
+}
+
+.assignment-card__difficulty.hard {
+  background: #ef4444;
+}
